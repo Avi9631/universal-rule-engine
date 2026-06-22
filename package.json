@@ -1,0 +1,38 @@
+{
+  "name": "rule-based-dynamic-json",
+  "version": "1.0.0",
+  "description": "CSV rule-driven dynamic JSON generator and validator for Node.js",
+  "type": "module",
+  "main": "./UniversalRuleEngine.js",
+  "exports": {
+    ".": "./UniversalRuleEngine.js"
+  },
+  "files": [
+    "UniversalRuleEngine.js",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "publishConfig": {
+    "access": "public",
+    "registry": "https://registry.npmjs.org/"
+  },
+  "keywords": [
+    "csv",
+    "json",
+    "rule-engine",
+    "validation",
+    "dynamic-json"
+  ],
+  "scripts": {
+    "test": "node --test UniversalRuleEngine.test.js",
+    "check": "node --check UniversalRuleEngine.js && node --test UniversalRuleEngine.test.js",
+    "pack:dry-run": "npm pack --dry-run"
+  },
+  "dependencies": {
+    "lodash": "^4.18.1",
+    "safe-regex2": "^5.1.1"
+  },
+  "license": "MIT"
+}
